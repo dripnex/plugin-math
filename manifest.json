@@ -1,0 +1,7 @@
+{
+  "id": "math",
+  "name": "Math",
+  "version": "0.1.0",
+  "description": "Insert a LaTeX math fence at the cursor. KaTeX rendering ships with Dripnex.",
+  "main": "dist/index.js"
+}
